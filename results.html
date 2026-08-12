@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Examination Results | Carmel Schools</title>
+  <meta name="description" content="Search and download official examination result documents by year, class and exam type.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 8l11 5 9-4.09V16h2V8L12 3zM4 12.5V16c0 1.66 3.58 3 8 3s8-1.34 8-3v-3.5l-8 3.64-8-3.64z"/></svg>
+        <span data-i18n="site.name">Carmel Schools</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="academics.html" class="active" aria-current="page" data-i18n="nav.academics">Academics</a></li>
+          <li><a href="elearning.html" data-i18n="nav.elearning">e-Learning</a></li>
+          <li><a href="admissions.html" data-i18n="nav.admissions">Admissions</a></li>
+          <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="portal.html" data-i18n="nav.portal">Academician Portal</a>
+      </nav>
+      <button class="lang-switch" type="button" data-lang-toggle aria-label="Switch language">SW</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container breadcrumb"><a href="academics.html" data-i18n="crumb.academics">Academics</a> &rsaquo; <span data-i18n="crumb.results">Examination Results</span></div>
+    <section class="section">
+      <div class="container">
+        <h1 data-i18n="results.title">Examination Results</h1>
+        <p class="lead" style="max-width:720px" data-i18n="results.lead">Securely access and download official academic performance records. Please use the provided filters to locate specific result documents.</p>
+
+        <form id="filter-form" class="filter-bar" method="get" action="#">
+          <div class="form-field" style="margin:0">
+            <label for="filter-year" data-i18n="results.filter.year">Academic Year</label>
+            <select class="input" id="filter-year" name="year">
+              <option value="" data-i18n="results.filter.selectYear">Select Year</option>
+              <option value="2024">2024</option>
+              <option value="2023">2023</option>
+              <option value="2022">2022</option>
+            </select>
+          </div>
+          <div class="form-field" style="margin:0">
+            <label for="filter-class" data-i18n="results.filter.class">Class</label>
+            <select class="input" id="filter-class" name="class">
+              <option value="" data-i18n="results.filter.selectClass">Select Class</option>
+              <option value="Grade 4">Grade 4</option>
+              <option value="Grade 7">Grade 7</option>
+              <option value="Kindergarten">Kindergarten</option>
+              <option value="Grade 1">Grade 1</option>
+              <option value="Grade 3">Grade 3</option>
+              <option value="Grade 6">Grade 6</option>
+              <option value="Grade 2">Grade 2</option>
+              <option value="Grade 5">Grade 5</option>
+            </select>
+          </div>
+          <div class="form-field" style="margin:0">
+            <label for="filter-type" data-i18n="results.filter.type">Exam Type</label>
+            <select class="input" id="filter-type" name="type">
+              <option value="" data-i18n="results.filter.selectType">Select Type</option>
+              <option value="Annual Examination">Annual Examination</option>
+              <option value="Regional Mock">Regional Mock</option>
+              <option value="Term 2 Terminal">Term 2 Terminal</option>
+              <option value="Term 1 Mid-Term">Term 1 Mid-Term</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit" data-i18n="results.filter.search">Search</button>
+          <a class="btn btn-secondary" id="filter-clear" href="results.html" data-i18n="results.filter.clear">Clear</a>
+        </form>
+
+        <div class="table-wrap">
+          <table class="data" id="results-table">
+            <thead>
+              <tr>
+                <th data-i18n="results.table.student">Student ID</th>
+                <th data-i18n="results.table.class">Class</th>
+                <th data-i18n="results.table.type">Exam Term / Type</th>
+                <th style="text-align:right" data-i18n="results.table.action">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-year="2024" data-class="Grade 4" data-type="Annual Examination">
+                <td><strong>***4829</strong></td>
+                <td>Grade 4</td>
+                <td><span class="chip">Annual Examination</span></td>
+                <td style="text-align:right"><a href="assets/doc/sample-result.pdf" download>Download PDF</a></td>
+              </tr>
+              <tr data-year="2024" data-class="Grade 7" data-type="Regional Mock">
+                <td><strong>***1053</strong></td>
+                <td>Grade 7</td>
+                <td><span class="chip">Regional Mock</span></td>
+                <td style="text-align:right"><a href="assets/doc/sample-result.pdf" download>Download PDF</a></td>
+              </tr>
+              <tr data-year="2024" data-class="Kindergarten" data-type="Term 2 Terminal">
+                <td><strong>***7721</strong></td>
+                <td>Kindergarten</td>
+                <td><span class="chip">Term 2 Terminal</span></td>
+                <td style="text-align:right"><a href="assets/doc/sample-result.pdf" download>Download PDF</a></td>
+              </tr>
+              <tr data-year="2023" data-class="Grade 1" data-type="Term 1 Mid-Term">
+                <td><strong>***2390</strong></td>
+                <td>Grade 1</td>
+                <td><span class="chip">Term 1 Mid-Term</span></td>
+                <td style="text-align:right"><a href="assets/doc/sample-result.pdf" download>Download PDF</a></td>
+              </tr>
+              <tr data-year="2023" data-class="Grade 3" data-type="Annual Examination">
+                <td><strong>***5514</strong></td>
+                <td>Grade 3</td>
+                <td><span class="chip">Annual Examination</span></td>
+                <td style="text-align:right"><a href="assets/doc/sample-result.pdf" download>Download PDF</a></td>
+              </tr>
+              <tr data-year="2023" data-class="Grade 6" data-type="Term 2 Terminal">
+                <td><strong>***8802</strong></td>
+                <td>Grade 6</td>
+                <td><span class="chip">Term 2 Terminal</span></td>
+                <td style="text-align:right"><a href="assets/doc/sample-result.pdf" download>Download PDF</a></td>
+              </tr>
+              <tr data-year="2022" data-class="Grade 2" data-type="Term 1 Mid-Term">
+                <td><strong>***1177</strong></td>
+                <td>Grade 2</td>
+                <td><span class="chip">Term 1 Mid-Term</span></td>
+                <td style="text-align:right"><a href="assets/doc/sample-result.pdf" download>Download PDF</a></td>
+              </tr>
+              <tr data-year="2022" data-class="Grade 5" data-type="Regional Mock">
+                <td><strong>***9043</strong></td>
+                <td>Grade 5</td>
+                <td><span class="chip">Regional Mock</span></td>
+                <td style="text-align:right"><a href="assets/doc/sample-result.pdf" download>Download PDF</a></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="table-foot">
+            <span id="results-count">Showing 8 of 8 results</span>
+            <span class="muted">Page 1</span>
+          </div>
+        </div>
+
+        <div class="notice" style="margin-top:var(--s-lg)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+          <div>
+            <h4 style="margin-bottom:var(--s-xs)" data-i18n="results.notice.title">Official Document Verification</h4>
+            <p class="muted" style="margin:0" data-i18n="results.notice.text">Digital copies downloaded from this portal are officially recognised by Carmel Pre and Primary School for internal records. For certified hard copies requiring the school stamp, please present the printed PDF to the Academic Registrar's office during working hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3 data-i18n="site.fullName">Carmel Pre and Primary School</h3>
+        <p data-i18n="site.tagline">Dedicated to nurturing academic excellence and foundational character in a supportive environment.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.accreditations">Accreditations</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.necta.go.tz/" target="_blank" rel="noreferrer">NECTA</a></li>
+          <li><a href="https://www.tie.go.tz/" target="_blank" rel="noreferrer">TIE</a></li>
+          <li><a href="https://www.tamisemi.go.tz/" target="_blank" rel="noreferrer">TAMISEMI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact">Contact</h4>
+        <ul class="footer-links plain">
+          <li>Mbeya Region, Tanzania</li>
+          <li><a href="mailto:info@carmelschool.ac.tz">info@carmelschool.ac.tz</a></li>
+          <li><a href="tel:+255614077079">+255 614 077 079</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> <span data-i18n="site.fullName">Carmel Pre and Primary School</span>. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

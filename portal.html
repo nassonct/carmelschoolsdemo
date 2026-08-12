@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academician Portal | Carmel Schools</title>
+  <meta name="description" content="Secure staff login for the Carmel School academician portal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 8l11 5 9-4.09V16h2V8L12 3zM4 12.5V16c0 1.66 3.58 3 8 3s8-1.34 8-3v-3.5l-8 3.64-8-3.64z"/></svg>
+        <span data-i18n="site.name">Carmel Schools</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="academics.html" data-i18n="nav.academics">Academics</a></li>
+          <li><a href="elearning.html" data-i18n="nav.elearning">e-Learning</a></li>
+          <li><a href="admissions.html" data-i18n="nav.admissions">Admissions</a></li>
+          <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="portal.html" class="active" aria-current="page" data-i18n="nav.portal">Academician Portal</a>
+      </nav>
+      <button class="lang-switch" type="button" data-lang-toggle aria-label="Switch language">SW</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="auth-split">
+      <div class="auth-visual" style="background-image:url('assets/img/carmel3.png')" role="img" aria-label="Carmel School classroom in session"></div>
+      <div class="auth-pane">
+        <div class="auth-card">
+          <div class="auth-head">
+            <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" style="fill:var(--primary-deep)"><path d="M12 3 1 8l11 5 9-4.09V16h2V8L12 3zM4 12.5V16c0 1.66 3.58 3 8 3s8-1.34 8-3v-3.5l-8 3.64-8-3.64z"/></svg>
+            <h2 style="margin-bottom:var(--s-xs)" data-i18n="site.name">Carmel Schools</h2>
+            <p class="muted" style="margin:0" data-i18n="portal.subtitle">Academician Portal Access</p>
+          </div>
+
+          <div class="auth-box">
+            <h3 data-i18n="portal.title">Staff Login</h3>
+            <div class="alert alert-error" style="display:none" data-error-message></div>
+            <form method="post" data-validate novalidate>
+              <div class="form-field">
+                <label for="staff-user" data-i18n="portal.username">Username or Staff ID</label>
+                <input class="input" id="staff-user" name="username" type="text" required autocomplete="username">
+              </div>
+              <div class="form-field">
+                <div style="display:flex;justify-content:space-between;align-items:baseline">
+                  <label for="staff-pass" data-i18n="portal.password">Password</label>
+                  <a class="form-note" href="contact.html" data-i18n="portal.forgot">Forgot Password?</a>
+                </div>
+                <input class="input" id="staff-pass" name="password" type="password" required autocomplete="current-password">
+              </div>
+              <button class="btn btn-primary btn-block" type="submit" data-i18n="portal.login">Login &rarr;</button>
+            </form>
+          </div>
+
+          <p class="secure-note">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6a5 5 0 0 0-10 0v2H6v12h12V8zM9 6a3 3 0 0 1 6 0v2H9V6z"/></svg>
+            <span data-i18n="portal.note">Secure Institutional Portal. Authorized personnel only.</span>
+          </p>
+          <p style="text-align:center;margin-top:var(--s-md)"><a href="index.html" data-i18n="portal.back">&larr; Back to Website</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3 data-i18n="site.fullName">Carmel Pre and Primary School</h3>
+        <p data-i18n="site.tagline">Dedicated to nurturing academic excellence and foundational character in a supportive environment.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.accreditations">Accreditations</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.necta.go.tz/" target="_blank" rel="noreferrer">NECTA</a></li>
+          <li><a href="https://www.tie.go.tz/" target="_blank" rel="noreferrer">TIE</a></li>
+          <li><a href="https://www.tamisemi.go.tz/" target="_blank" rel="noreferrer">TAMISEMI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact">Contact</h4>
+        <ul class="footer-links plain">
+          <li>Mbeya Region, Tanzania</li>
+          <li><a href="mailto:info@carmelschool.ac.tz">info@carmelschool.ac.tz</a></li>
+          <li><a href="tel:+255614077079">+255 614 077 079</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> <span data-i18n="site.fullName">Carmel Pre and Primary School</span>. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
